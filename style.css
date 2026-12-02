@@ -15,4 +15,10 @@
 .header{
     display: flex;
     justify-content: space-between;
+    align-items: center;
+    padding: 0 7vw;
+    height: 60px;
+    background-color: rgb(248,232,217);
+    border-bottom: 2px solid rgb(252,196,124);
+    box-shadow: 0 2px 20px rgb(253,124,124);
 }
