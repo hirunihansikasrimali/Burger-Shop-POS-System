@@ -31,6 +31,7 @@ const recordModal=new bootstrap.Modal(document.getElementById("recordModal"));
 const toast=new bootstrap.Toast(document.getElementById("appToast"),{delay:2400});
 
 const money=n=>"Rs. "+Number(n||0).toLocaleString("en-LK",{minimumFractionDigits:2,maximumFractionDigits:2});
+
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
 function loadDB(){try{const raw=localStorage.getItem(STORE_KEY);return raw?JSON.parse(raw):structuredClone(seedData)}catch(e){return structuredClone(seedData)}}
 function saveDB(){localStorage.setItem(STORE_KEY,JSON.stringify(db))}
