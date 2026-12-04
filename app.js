@@ -12,7 +12,9 @@ const seedData={
  {id:8,name:"GrillMaster Feast",category:"Burger",price:2200,description:"Our house favorite with golden sides.",image:"https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80"}
  ],
 
- customers:[{id:1,name:"Nimal Perera",phone:"0771234567",email:"nimal@example.com"},{id:2,name:"Kavindi Silva",phone:"0719876543",email:"kavindi@example.com"}],
+ customers:[
+    {id:1,name:"Nimal Perera",phone:"0771234567",email:"nimal@example.com"},{id:2,name:"Kavindi Silva",phone:"0719876543",email:"kavindi@example.com"}
+],
  orders:[]
 };
 
