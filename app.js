@@ -25,6 +25,7 @@ seedData.products[6].image="https://images.unsplash.com/photo-1600271886742-f049
 seedData.products[7].image="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80";
 
 let db=loadDB(),cart=[],landingFilter="All",posFilter="All",editingId=null,modalType="";
+
 const recordModal=new bootstrap.Modal(document.getElementById("recordModal"));
 const toast=new bootstrap.Toast(document.getElementById("appToast"),{delay:2400});
 const money=n=>"Rs. "+Number(n||0).toLocaleString("en-LK",{minimumFractionDigits:2,maximumFractionDigits:2});
