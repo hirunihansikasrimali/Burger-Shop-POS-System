@@ -1,4 +1,5 @@
 const STORE_KEY="grillmaster_gold_pos_v1";
+
 const seedData={
  products:[
  {id:1,name:"Golden Classic Burger",category:"Burger",price:1250,description:"Juicy grilled beef, cheddar, lettuce & house sauce.",image:"https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80"},
@@ -10,14 +11,17 @@ const seedData={
  {id:7,name:"Fresh Lemon Cooler",category:"Drink",price:450,description:"A bright, refreshing citrus drink.",image:"https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=80"},
  {id:8,name:"GrillMaster Feast",category:"Burger",price:2200,description:"Our house favorite with golden sides.",image:"https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80"}
  ],
+
  customers:[{id:1,name:"Nimal Perera",phone:"0771234567",email:"nimal@example.com"},{id:2,name:"Kavindi Silva",phone:"0719876543",email:"kavindi@example.com"}],
  orders:[]
 };
+
 // Fix known-good image links for seed items (remote photos; internet required)
 seedData.products[1].image="https://images.unsplash.com/photo-1553979459-d2229ba7433a?auto=format&fit=crop&w=700&q=80";
 seedData.products[5].image="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=80";
 seedData.products[6].image="https://images.unsplash.com/photo-1600271886742-f049cd451bba?auto=format&fit=crop&w=700&q=80";
 seedData.products[7].image="https://images.unsplash.com/photo-1550547660-d9450f859349?auto=format&fit=crop&w=700&q=80";
+
 let db=loadDB(),cart=[],landingFilter="All",posFilter="All",editingId=null,modalType="";
 const recordModal=new bootstrap.Modal(document.getElementById("recordModal"));
 const toast=new bootstrap.Toast(document.getElementById("appToast"),{delay:2400});
